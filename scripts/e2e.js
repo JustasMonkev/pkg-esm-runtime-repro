@@ -72,5 +72,3 @@ for (const testCase of cases) {
   }
   console.log(`reproduced ${testCase.expectedError}`);
 }
-
-console.log('E2E reproduced ISSUE.md for both cases.');
