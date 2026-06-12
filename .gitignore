@@ -1,0 +1,9 @@
+node_modules/
+!app/node_modules/
+!app/node_modules/esm-only/
+!app/node_modules/esm-only/**
+!app/node_modules/req-mjs/
+!app/node_modules/req-mjs/**
+pkg-esm-poc-*.tgz
+*.log
+dist/
